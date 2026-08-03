@@ -1,1 +1,0 @@
-# Assessments---1-ST---Manual-Testing
